@@ -1,0 +1,3 @@
+Passwords must be strong (e.g., include letters and numbers).
+Employees should attend yearly security training sessions.
+Our servers are backed up periodically.

@@ -1,0 +1,21 @@
+# Python Dependencies for Offline Policy Gap Analysis System
+# Install with: pip install -r requirements.txt
+
+# Core ML/AI Libraries
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers>=2.2.0
+
+# Vector Database
+faiss-cpu>=1.7.4
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Optional: Progress bars (sentence-transformers uses this)
+tqdm>=4.65.0
+
+# Note: This installs CPU-only versions
+# Total download size: ~6GB for models on first run
+# Minimum RAM: 16GB recommended
+# Python version: 3.9 or higher required
